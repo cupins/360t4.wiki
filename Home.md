@@ -1,7 +1,23 @@
-TCSS360 Team 4 Wiki Page
-Group Members: Reid Stuberg, Chris Dale, Tim Weaver, Christian Boettcher, Gabriel Summers.
+#Welcome to the _____ wiki
+Welcome to the wiki for the _____ developement team.
+#Group Members
+Reid Stuberg 
 
-PivotalTracker URL: https://www.pivotaltracker.com/n/projects/1966505 
+Chris Dale 
+
+Tim Weaver 
+
+Christian Boettcher 
+
+Gabriel Summers
 
 
-Minute 0 created Wiki:
+#Available Service Endpoints
+
+#PivotalTracker
+Our [PivotalTracker](https://www.pivotaltracker.com/n/projects/1966505 )
+
+#Showcase Feature Description
+Our showcase feature will be searching for coffee shops matching the ones in our database on Instagram and posting related pictures that we find in the coffee shop description page.
+
+#Minutes
