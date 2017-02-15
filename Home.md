@@ -1,5 +1,5 @@
-#Welcome to the _____ wiki
-Welcome to the wiki for the _____ developement team.
+#Welcome to the Team 4 Coffee Tracker wiki
+Welcome to the wiki for the Coffee Tracker developement team.
 #Group Members
 Reid Stuberg 
 
