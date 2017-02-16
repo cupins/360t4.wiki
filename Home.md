@@ -16,6 +16,12 @@ https://team4360.herokuapp.com/
 
 
 #Available Service Endpoints
+[Create Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_shop.sh)
+[Read Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_shops.sh)
+[Update Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_shop.sh)
+[Delete Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_shop.sh)
+
+
 
 #PivotalTracker
 Our [PivotalTracker](https://www.pivotaltracker.com/n/projects/1966505 )
