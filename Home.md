@@ -32,9 +32,9 @@ Our showcase feature will be searching for coffee shops matching the ones in our
 #API
 name : string        // the name of the coffee shop
 
-city : string        // the city of said coffee shop
+city : string        // the city said coffee shop resides in
 
-state : string       // the state of said coffee shop
+state : string       // the state said coffee shop resides in 
 
 zip : long           // the zip code of said coffee shop
 
@@ -44,7 +44,7 @@ opentime : int       // the time when the coffee shop opens (b/t 0 - 2400 milita
 
 closetime : int      // the time when the coffee shop closes (b/t 0 - 2400 military time)
 
-description : string // where we tell our brain-washed cult what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
+description : string // a brief description where we tell our brain-washed cult what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
 
 (all fields are lower-case w/ no spaces)
 
