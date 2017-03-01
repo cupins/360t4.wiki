@@ -44,7 +44,7 @@ opentime : int       // the time when the coffee shop opens (b/t 0 - 2400 milita
 
 closetime : int      // the time when the coffee shop closes (b/t 0 - 2400 military time)
 
-description : string // a brief description where we tell our brain-washed cult what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
+description : string // a brief description where we tell our brain-washed following what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
 
 (all fields are lower-case w/ no spaces)
 
