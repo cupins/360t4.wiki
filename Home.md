@@ -17,9 +17,14 @@ https://team4360.herokuapp.com/
 
 #Available Service Endpoints
 [Create Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_shop.sh)
+
 [Read Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_shops.sh)
+
 [Update Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_shop.sh)
+
 [Delete Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_shop.sh)
+
+
 
 
 
@@ -48,7 +53,7 @@ description : string // a brief description where we tell our brain-washed follo
 
 (all fields are lower-case w/ no spaces)
 
-#Minutes
+#Minutes (phase 1)
 (2/3/2017) Phase 1: group meeting 1.5 @ 10:00
 
 
@@ -148,7 +153,7 @@ Worked/Updated on Coffee_ShopServices.java
 
 developing on get model and push model
 
-
+#minutes (phase 2)
 (2/14/2017) Phase 2: group meeting 7
 
 
