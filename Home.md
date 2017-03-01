@@ -147,3 +147,103 @@ Worked/Updated on Coffee_ShopServices.java
 9:40-
 
 developing on get model and push model
+
+
+(2/14/2017) Phase 2: group meeting 7
+
+
+5:30 –
+
+Working on Json objects.
+
+	Updating Coffee_Shop Json and User Jaon (fred.json and fred_delete.json)
+
+
+6:00 – 
+
+Sketched out how to map data from User_table, Review_table, & Coffee_Shop_table
+
+User and Coffee_Shop will have a primary key (userid and cid respectively) with Review containing a primary key plus forigen keys being the primary keys of the other two objects.  
+
+Json objects (fred_update, shop_six, review_one_update, review_one_delete), updating Coffee_Shop.java, and UserService.java
+
+
+6:30 – 
+
+Small fixes to Model and Object files User.java
+
+Update create_database.sql
+
+Changed endpoint and implement fixes of…
+
+create_user.sh
+
+update_user.sh
+
+update_shop.sh
+
+delete_user.sh
+
+delete_shop.sh
+
+delete_review.sh
+
+get_reviews.sh 
+
+
+7:00 –
+
+Update fred.json
+
+update_review.sh
+
+get_shops.sh
+
+get_users.sh
+
+fixed Model.java (deleteUser)
+
+finished up with User
+
+
+7:30 –
+
+Update delete_review
+
+fixed Model.java (deleteReview)
+
+finished up with Review
+
+
+8:00 –
+
+Working on error in regards to coffee shop table
+
+Fix Coffee_Shop.java
+
+Added deleteCShop method in Model.java
+
+Edits to Coffee_shopService.java
+
+
+8:30 – 
+
+Edit to delete_shop.sh
+
+Edit to Model.java
+
+Bug hunting
+
+
+9:00 –
+
+Bug hunting cont.
+
+Changed all the calls containing ‘url’ to ‘website’ 
+
+Finished edits to Model
+
+Finished with coffee shop 
+
+Finished CRUD operation
+
