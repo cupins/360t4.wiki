@@ -25,9 +25,6 @@ https://team4360.herokuapp.com/
 [Delete Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_shop.sh)
 
 
-
-
-
 #PivotalTracker
 Our [PivotalTracker](https://www.pivotaltracker.com/n/projects/1966505 )
 
