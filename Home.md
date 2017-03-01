@@ -242,9 +242,7 @@ Bug hunting
 
 9:00 –
 
-Bug hunting cont.
-
-Changed all the calls containing ‘url’ to ‘website’ 
+Bug hunting cont. 
 
 Finished edits to Model
 
