@@ -15,25 +15,43 @@ Gabriel Summers
 https://team4360.herokuapp.com/
 
 
-#Available Service Endpoints and Test Scripts
-[Create Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_shop.sh)
-[Read Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_shops.sh)
-[Update Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_shop.sh)
-[Delete Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_shop.sh)
+#Available Service Endpoints, Test Scripts and JSONs
+[Create Shop Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/create_shop.sh)
+[Create Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/shop_one.json)
+
+[Read Shop Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/get_shops.sh)
+
+[Update Shop Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/update_shop.sh)
+[Update Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/shop_five.json)
+
+[Delete Shop Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/delete_shop.sh)
+[Delete Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/shop_two_delete.json)
 
 ["Shops Endpoint" data](https://team4360.herokuapp.com/tcss360/shops)
 
-[Create Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_review.sh)
-[Read Reviews JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_reviews.sh)
-[Update Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_review.sh)
-[Delete Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_review.sh)
+[Create Review Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/create_review.sh)
+[Create Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/review_one.json)
+
+[Read Reviews Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/get_reviews.sh)
+
+[Update Review Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/update_review.sh)
+[Update Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/review_one_update.json)
+
+[Delete Review Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/delete_review.sh)
+[Delete Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/review_one_delete.json)
 
 ["Reviews Endpoint" data](https://team4360.herokuapp.com/tcss360/reviews)
 
-[Create User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_user.sh)
-[Read Users JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_user.sh)
-[Update User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_user.sh)
-[Delete User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_user.sh)
+[Create User Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/create_user.sh)
+[Create User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/fred.json)
+
+[Read Users Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/get_user.sh)
+
+[Update User Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/update_user.sh)
+[Update User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/fred_update.json)
+
+[Delete User Test Script](https://github.com/cupins/360t4/blob/master/src/scripts/delete_user.sh)
+[Delete User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/fred_delete.json)
 
 ["Users Endpoint" data](https://team4360.herokuapp.com/tcss360/users)
 
