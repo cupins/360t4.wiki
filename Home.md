@@ -15,7 +15,7 @@ Gabriel Summers
 https://team4360.herokuapp.com/
 
 
-#Available Service Endpoints
+#Available Service Endpoints and Test Scripts
 [Create Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_shop.sh)
 [Read Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_shops.sh)
 [Update Shop JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_shop.sh)
@@ -23,9 +23,17 @@ https://team4360.herokuapp.com/
 
 ["Shops Endpoint" data](https://team4360.herokuapp.com/tcss360/shops)
 
-
+[Create Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_review.sh)
+[Read Reviews JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_reviews.sh)
+[Update Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_review.sh)
+[Delete Review JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_review.sh)
 
 ["Reviews Endpoint" data](https://team4360.herokuapp.com/tcss360/reviews)
+
+[Create User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/create_user.sh)
+[Read Users JSON](https://github.com/cupins/360t4/blob/master/src/scripts/get_user.sh)
+[Update User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/update_user.sh)
+[Delete User JSON](https://github.com/cupins/360t4/blob/master/src/scripts/delete_user.sh)
 
 ["Users Endpoint" data](https://team4360.herokuapp.com/tcss360/users)
 
