@@ -1,5 +1,5 @@
 #Welcome to the Team 4 Coffee Tracker wiki
-Welcome to the wiki for the Coffee Tracker developement team.
+Welcome to the wiki for the Coffee Tracker development team.
 #Group Members
 Reid Stuberg 
 
@@ -188,14 +188,14 @@ developing on get model and push model
 
 Working on Json objects.
 
-	Updating Coffee_Shop Json and User Jaon (fred.json and fred_delete.json)
+	Updating Coffee_Shop Json and User Json (fred.json and fred_delete.json)
 
 
 6:00 – 
 
 Sketched out how to map data from User_table, Review_table, & Coffee_Shop_table
 
-User and Coffee_Shop will have a primary key (userid and cid respectively) with Review containing a primary key plus forigen keys being the primary keys of the other two objects.  
+User and Coffee_Shop will have a primary key (userid and cid respectively) with Review containing a primary key plus foreign keys being the primary keys of the other two objects.  
 
 Json objects (fred_update, shop_six, review_one_update, review_one_delete), updating Coffee_Shop.java, and UserService.java
 
