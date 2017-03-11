@@ -61,19 +61,13 @@ Our [PivotalTracker](https://www.pivotaltracker.com/n/projects/1966505 )
 #Showcase Feature Description
 Our showcase feature will be searching for coffee shops matching the ones in our database on Instagram and posting related pictures that we find in the coffee shop description page.
 
-#API
+#Coffee Shop REST GET API
 name : string        // the name of the coffee shop
-
 city : string        // the city said coffee shop resides in
-
 state : string       // the state said coffee shop resides in 
-
 zip : long           // the zip code of said coffee shop
-
 phone : long         // the phone number of said coffee shop
-
 opentime : int       // the time when the coffee shop opens (b/t 0 - 2400 military time)
-
 closetime : int      // the time when the coffee shop closes (b/t 0 - 2400 military time)
 
 description : string // a brief description where we tell our brain-washed followers what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
