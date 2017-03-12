@@ -80,13 +80,13 @@ closetime : int      // the time when the coffee shop closes (b/t 0 - 2400 milit
 
 description : string // a brief description where we tell our brain-washed followers what to believe in order to manipulate the stock exchange in our favor and slowly take over the world.
 
+(all fields are lower-case w/ no spaces)
+
 **How to use**
 
 Our Endpoint is [here](https://rickrolls.herokuapp.com/tcss360/share/)
 
 Use[ this script](https://github.com/cupins/360t4/blob/master/src/scripts/z.sh) and update the endpoint in the script to GET from different projects and POST to this coffee shops web app. **Note python is a dependency
-
-(all fields are lower-case w/ no spaces)
 
 #Minutes (phase 1)
 (2/3/2017) Phase 1: group meeting 1.5 @ 10:00
