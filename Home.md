@@ -285,3 +285,123 @@ Finished with coffee shop
 
 Finished CRUD operation
 
+
+(3/11/2017) Phase 3: group meeting 8
+
+12:30 – 
+	Work on crud operations for “Review” service
+	Research getting and setting session variables
+  
+1:00-
+	Research scroll box formatting for JS
+	Fixed hover effects for selecting coffee shops
+	Worked on home.html (view)
+	Working on sharing implementation 4
+	
+1:30-
+	Worked on add_shop.html
+	Worked on register.html
+Worked on home.html (model)
+	Work on data sharing feature
+2:00-
+	(Lunch break)
+3:00 –
+	Working on review service.java
+Edits to Model.java for review services
+Edits to home.html for review services
+Edits to index.html for home page
+
+3:30 –
+Made edits and added share feature to Model.java
+		Added getShare function designed to use agreed upon API to use data.
+	Made edits to create_databace.sql
+		Added new feature so a URL can be accepted by Heroku
+		Made our API more similar to the agreed upon API
+	Created ShareService.java
+	Created Share.java
+4:00- 
+	Added functions and minor fixes to home.html
+4:30-
+	Edits to home.html for review functionality
+	Implementation of sessionStorage in index.html
+	Additional fixes to home.html
+	Added Ajax and rendering functionality for getReviewsUser in home.html
+5:00 –
+	Research into how to implement a REST client in java to pull information from Heroku 
+coffee shop URLs 
+continuing work on review services
+5:30-
+	(team bonding)
+6:00-
+	Continued research on how to pull on URLs from other coffee shops and how to best 
+implement that data into our web service
+6:30-
+	Edits to Model.java
+	Minor typos in home.html
+	Added new endpoint_one.json to connect with group 3’s endpoint, "https://gentle 
+coast-59786.herokuapp.com/tcss360/coffeeShop/api/shops"
+7:00-
+	Update review in home.html to save
+	Edits to ShareServices.java @POST section
+Minor fixes to ShareService.java and endpoint_one.json
+	Testing review
+	Fixes to home.html
+7:30-
+	Change share implementation to work with shellscript 
+	Create import_shops.sh
+	Fixes to ShareService.java
+	Fixes to home.html
+8:00-
+	Fixes to import_shops.sh
+	Edits to home.html for rendering purposes
+	Edits on sessionStorage for review.userid in home.html
+Edits to home.html
+	Extra web service functionality in ShareService.java and Model.java for parsing Json 
+objects
+
+	
+8:30-
+	Utilizing small Python script to parse endpoint of group 3 “helper.py” and “jp.py”
+	Create a small shell script to get group 3’s end point
+	Edits to home.html
+	Edits to ShareServices.java
+9:00-
+	Continual work on helper.py and jp.py and research into python string parsing
+	Edits to home.html
+9:30-
+Edits to register.html
+	Edits to Model.java
+10:00-
+	Added update_review.html
+Fixes to home.html
+Fixes to update_review.html
+10:30-
+Fixes to home.html
+Fixes to update_review.html
+11:00-
+	Fixes to add_shop.html to match class API
+	Edits to Coffee_shop.java to match API
+	Edits to Model.java to match API
+12:00- 
+	Edits to Review_Servise.java for formatting purposes
+	Edits to Model.java for reading in the reviews of other groups coffee shops
+12:30-
+	Testing printing of dates for review
+
+(3/12/2017) Phase 3: group meeting 9
+
+2:00- 
+	Edits to Model.java to select data from reviews
+	Edits to update_review.html
+	Fixing syntax on Model.java
+2:30-
+	Create Update_User.html
+	Added update_shop and update_user functionality to home.html
+	sessionStorage.cid added to home .html
+	Update update_shop.html
+	Update update_user.html
+3:00-
+	Update update_review.html in regards to updating comments and rating
+	Update Model.java for processing the coffee shop description of other groups
+	Added description methods and fields in our Coffee_Shop.java 
+	Added table body to update_shop.html
