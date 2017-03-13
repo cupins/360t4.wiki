@@ -87,10 +87,9 @@ description : string // a brief description where we tell our brain-washed follo
 Our Endpoint is [here](https://team4360.herokuapp.com/tcss360/shops/)
 
 Use[ this script](https://github.com/cupins/360t4/blob/master/src/scripts/z.sh) and update the endpoint in the script to GET from different projects and POST to this coffee shops web app. **Note python is a dependency
-
-#Minutes (phase 1)
-(2/3/2017) Phase 1: group meeting 1.5 @ 10:00
-
+# Project Status Reports
+## Minutes (phase 1)
+###(2/3/2017) Phase 1: group meeting 1.5 hours @ 10:00
 
 10:20-
 
@@ -112,24 +111,18 @@ Skimmed over client interview
 Generate user stories
 
 
-10:40-
+10:40-Set up meeting on Mon 2/8 @ 12:30
 
-Set up meeting on Mon 2/8 @ 12:30
-
-
-
-(2/8/2017) Phase 1: group meeting 3
+###(2/8/2017) Phase 1: group meeting 3
 
 7:30- due to scheduling, changed meeting to after class
-
 
 Discussed work load / Divided up work
 
 Discussed Showcase feature and layout of web-page
 
 
-
-(2/13/2017) Phase 1: group meeting 4 
+###(2/13/2017) Phase 1: group meeting 4 
 
 8:00p-
 
@@ -138,8 +131,7 @@ Tried pushing project to get hub
 Discussed various code sharing techniques
 
 
-
-(2/14/2017) Phase 1: group meeting 5
+###(2/14/2017) Phase 1: group meeting 5
 
 7:20p-
 
@@ -188,15 +180,14 @@ Worked/Updated on Coffee_ShopServices.java
 
 developing on get model and push model
 
-#minutes (phase 2)
-(2/14/2017) Phase 2: group meeting 7
-
+##minutes (phase 2)
+###(2/14/2017) Phase 2: group meeting 7
 
 5:30 –
 
 Working on Json objects.
 
-	Updating Coffee_Shop Json and User Json (fred.json and fred_delete.json)
+Updating Coffee_Shop Json and User Json (fred.json and fred_delete.json)
 
 
 6:00 – 
@@ -286,7 +277,7 @@ Finished with coffee shop
 Finished CRUD operation
 
 
-#(3/11/2017) Phase 3: group meeting 8
+##(3/11/2017) Phase 3: group meeting 8
 
 12:30 – 
 
@@ -473,7 +464,7 @@ Finished CRUD operation
 	Testing printing of dates for review
 
 
-#(3/12/2017) Phase 3: group meeting 9
+##(3/12/2017) Phase 3: group meeting 9
 
 2:00- 
 
