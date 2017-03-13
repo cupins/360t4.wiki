@@ -84,7 +84,7 @@ description : string // a brief description where we tell our brain-washed follo
 
 **How to use**
 
-Our Endpoint is [here](https://rickrolls.herokuapp.com/tcss360/share/)
+Our Endpoint is [here](https://team4360.herokuapp.com/tcss360/shops/)
 
 Use[ this script](https://github.com/cupins/360t4/blob/master/src/scripts/z.sh) and update the endpoint in the script to GET from different projects and POST to this coffee shops web app. **Note python is a dependency
 
