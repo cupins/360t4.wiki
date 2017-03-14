@@ -495,3 +495,109 @@ Finished CRUD operation
 	Added description methods and fields in our Coffee_Shop.java 
 
 	Added table body to update_shop.html
+
+3:30-
+
+	Create hey.json
+
+	Fix model.java and z.sh to fix problems with our database
+
+4:00-
+
+Edits to …
+
+	Model.java
+
+	z.sh
+
+	jp.py
+
+to fix connectivity errors
+
+4:30-
+
+Edits to …
+
+        add_shop.html
+
+	Home.html
+
+	Model.java
+
+	Update_shop.html
+
+	Create_database.sql
+
+5:00-
+
+	Fixes to…
+
+		update_shop.html
+
+		Model.java
+
+		Coffee_shopSercice.java
+
+		Coffee_Shop.java
+
+		Jp.py
+
+		create_database.sql
+
+	in order to fix our API
+
+5:30-
+
+	Fixes to…
+
+		Model.java
+
+		add_shop.html
+
+		coffee_shop.java
+
+		home.html
+
+		create_database.sql
+
+	to clean up variable names
+
+6:00-
+
+	Updates to…
+
+		Model.java
+
+		update_shop.html
+
+		add_shop.html
+
+		coffee_shop.java
+
+7:00-
+
+	Fixes to z.hs
+
+	Updates to … 
+
+		Model.java
+
+                update_user.html
+
+                update_shop.html
+
+                create_user.html
+
+                create_shop.html
+
+7:30-
+
+	Update shellscripts
+
+	Delete unnecessary Json objects
+
+	Fix Json objects to match class API
+
+	Fix up home.html
+
+
